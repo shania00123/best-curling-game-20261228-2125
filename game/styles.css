@@ -1,0 +1,20 @@
+/* Glasshouse End — arena page chrome around the canvas rink. */
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; background: #0b141d;
+  display: flex; align-items: center; justify-content: center;
+  font-family: Georgia, 'Times New Roman', serif; color: #e8e0cc;
+}
+#arena { width: min(1280px, 100vw); padding: 8px; }
+#rink {
+  width: 100%; height: auto; display: block; border-radius: 12px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55); cursor: crosshair;
+}
+#controls-line {
+  margin: 8px 4px 0; font-size: 14px; line-height: 1.45; color: #9db8c6;
+  text-align: center;
+}
+body.shot { align-items: flex-start; }
+body.shot #arena { width: 1280px; padding: 0; }
+body.shot #rink { border-radius: 0; box-shadow: none; }
+body.shot #controls-line { display: none; }
